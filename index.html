@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Viajes 🌴</title>
+  <title>Empresa</title>
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -30,7 +30,7 @@
 
     footer {
       background-color: #212529;
-      color: white;
+      color: rgb(234, 227, 227);
       text-align: center;
       padding: 1.2rem 0;
       margin-top: 3rem;
@@ -42,7 +42,7 @@
   <!-- NAVBAR SUPERIOR -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">🌍 Projecte de Areeba</a>
+      <a class="navbar-brand fw-bold" href="#">UNITECH</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -50,9 +50,9 @@
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="#">Destinos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
           <li class="nav-item"><a class="nav-link" href="#">Ofertas</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacte">Sobre me</a></li>
         </ul>
       </div>
     </div>
@@ -115,7 +115,91 @@
     <div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
       <div class="col">
         <div class="card h-100 shadow-sm">
-          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="card-img-top" alt="Tailandia">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206" class="card-img-top" alt="Tailandia">
           <div class="card-body">
             <h5 class="card-title">Tailandia exótica</h5>
-            <p class="card-text">Descubre templos antiguos, playa
+            <p class="card-text">Descubre templos antiguos, playas doradas y una cultura fascinante.</p>
+          </div>
+          <div class="card-footer text-center">
+            <a href="#" class="btn btn-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" class="card-img-top" alt="Italia">
+          <div class="card-body">
+            <h5 class="card-title">Italia romántica</h5>
+            <p class="card-text">Arte, historia y la mejor comida del mundo en un solo destino.</p>
+          </div>
+          <div class="card-footer text-center">
+            <a href="#" class="btn btn-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" class="card-img-top" alt="Japón">
+          <div class="card-body">
+            <h5 class="card-title">Japón moderno</h5>
+            <p class="card-text">Tradición y tecnología en perfecta armonía.</p>
+          </div>
+          <div class="card-footer text-center">
+            <a href="#" class="btn btn-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🌐 FORMULARIO DE CONTACTO -->
+  <section id="contacte" class="my-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-6 bg-light p-4 rounded shadow">
+          <h2 class="text-center mb-3">Formulari de contacte</h2>
+          <p class="text-center text-muted mb-4">
+            Tens alguna consulta o desitges més informació? Escriu-nos!
+          </p>
+
+          <form action="https://formspree.io/f/mblpvqdo" method="POST" class="was-validated">
+     <div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 bg-light  rounded shadow">
+        <div class="mb-3">
+          <label for="nom" class="form-label">Nom i cognoms</label>
+          <input type="text" class="form-control" id="nom" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Correu electrònic</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="tel" class="form-label">Telèfon</label>
+          <input type="tel" class="form-control" id="tel" required>
+        </div>
+        <div class="mb-3">
+          <label for="missatge" class="form-label">Missatge</label>
+          <textarea class="form-control" id="missatge" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Enviar</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- 📍 BARRA INFERIOR / FOOTER -->
+  <footer>
+    <h5>🌐 Explora el mundo con Areeba</h5>
+    <p class="mb-0">© 2025 Viajes Increíbles | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
